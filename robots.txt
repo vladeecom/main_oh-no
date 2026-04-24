@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /error/
+Disallow: /privacy
+Disallow: /privacy.html
+
+Sitemap: https://oh-no.ru/sitemap.xml
